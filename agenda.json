@@ -81,11 +81,11 @@
    "role": "Freelance .NET / IoT Developer",
    "img": "img/CliffAgius.webp"
   },
-  "TonyEdwards": {
-   "key": "TonyEdwards",
-   "name": "Tony Edwards",
-   "role": "Lead Mobile Developer @ Sapphire Holidays",
-   "img": "img/TonyEdwards.webp"
+  "BruceLawson": {
+   "key": "BruceLawson",
+   "name": "Bruce Lawson",
+   "role": "Technical Communications Officer @ Vivaldi",
+   "img": "img/BruceLawson.webp"
   },
   "EdaEren": {
    "key": "EdaEren",
@@ -403,24 +403,18 @@
      "url": "https://conf.techmids.org/speakers/CliffAgius"
     },
     {
-     "id": "TonyEdwards",
+     "id": "BruceLawson",
      "room": "Screen 3",
-     "title": "How to be a Hip-Hop MC. . . P",
+     "title": "The Goose and the Common, or Bollocks to Big Tech",
      "speakers": [
-      "TonyEdwards"
+      "BruceLawson"
      ],
      "by": "",
      "abstract": [
-      "Admit it. You've always wanted to become a hip-hop MC. Well. . . I have some good news. Shaping your organisations data into something consumable by an LLM is exactly the same thing. . . kind of. This talk will blur the lines between between forming a rap super group and crafting the perfect MCP.",
-      "The recipe for becoming a good hip-hop group is simple enough. A strong name. A solid flow. And flawless features. These will get you started.",
-      "The same is surprisingly true for MCPs.",
-      "In this talk, Tony Edwards will walk the audience through the refinement of an MCP (Model Context Protocol) server. Starting with something that is, quite frankly useless, and tuning it into the ultimate AI assistant plus the tooling that sits behind it. As a continuation of his Beats, Rhymes, and Neural Nets side project, the talk will look at creating a server that follows the protocol to make the most out of the standard through the lens of a hip-hop supergroup.",
-      "Whilst the session is light-hearted, the lessons within are practical and real.",
-      "After taking 25 years of data from around the Sapphire Holidays group and getting it into secure, locally hosted LLMs (Large Language Model), Tony has learned a thing or two. Standing them alongside Azure Foundry, Microsoft's hosted AI platform, offers a comparison between the high upfront cost of the DIY option against the ongoing cost of an off the shelf enterprise offering. Spoiler alert. They can both quickly turn into fun time sinks.",
-      "If you are thinking of incorporating LLMs into your business or side project, you'll walk away from this session with a grounded overview of two of the main options, next steps in opening up your data in a sensible way regardless of tech stack, and quite possibly a desire to form a rap ensemble."
+      "Bollocks to Big Tech."
      ],
      "type": "Talk",
-     "url": "https://conf.techmids.org/speakers/TonyEdwards"
+     "url": "https://conf.techmids.org/speakers/BruceLawson"
     }
    ]
   },
@@ -687,6 +681,6 @@
    ]
   }
  ],
- "version": "ec76bce57fd0",
- "generated": "2026-11-25T23:37:12.390Z"
+ "version": "17c99469bea5",
+ "generated": "2026-11-26T19:00:10.391Z"
 }

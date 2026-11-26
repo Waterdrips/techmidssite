@@ -1,6 +1,6 @@
 // Offline support: keep the page, the agenda and speaker photos on the device.
 // The build script rewrites AGENDA_VERSION whenever the agenda changes.
-const AGENDA_VERSION = "ec76bce57fd0";
+const AGENDA_VERSION = "17c99469bea5";
 const CACHE = `tmconf-${AGENDA_VERSION}`;
 const CORE = ["./", "index.html", "agenda.json", "manifest.webmanifest", "icon.svg"];
 
