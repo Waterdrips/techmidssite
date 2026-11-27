@@ -81,11 +81,11 @@
    "role": "Freelance .NET / IoT Developer",
    "img": "img/CliffAgius.webp"
   },
-  "BruceLawson": {
-   "key": "BruceLawson",
-   "name": "Bruce Lawson",
-   "role": "Technical Communications Officer @ Vivaldi",
-   "img": "img/BruceLawson.webp"
+  "JimSeconde": {
+   "key": "JimSeconde",
+   "name": "Jim Seconde",
+   "role": "Senior Developer Advocate @ Vonage",
+   "img": "img/JimSeconde.webp"
   },
   "EdaEren": {
    "key": "EdaEren",
@@ -117,11 +117,11 @@
    "role": "Author",
    "img": "img/ColindaLatour.webp"
   },
-  "JimSeconde": {
-   "key": "JimSeconde",
-   "name": "Jim Seconde",
-   "role": "Senior Developer Advocate @ Vonage",
-   "img": "img/JimSeconde.webp"
+  "BruceLawson": {
+   "key": "BruceLawson",
+   "name": "Bruce Lawson",
+   "role": "Technical Communications Officer @ Vivaldi",
+   "img": "img/BruceLawson.webp"
   },
   "SteveWade": {
    "key": "SteveWade",
@@ -403,18 +403,20 @@
      "url": "https://conf.techmids.org/speakers/CliffAgius"
     },
     {
-     "id": "BruceLawson",
+     "id": "JimSeconde",
      "room": "Screen 3",
-     "title": "The Goose and the Common, or Bollocks to Big Tech",
+     "title": "Slop-Driven Development",
      "speakers": [
-      "BruceLawson"
+      "JimSeconde"
      ],
      "by": "",
      "abstract": [
-      "Bollocks to Big Tech."
+      "The year is 2026. We were promised hoverboots. That did not become the world we live in.",
+      "The world we live in is teaching every developer that they must be an influencer of some sort, for some reason, and AI has arrived to help us do it.",
+      "Join me on a quite frankly ridiculous journey, as I delve into the world of attempting to look at the top of your game, while actually showing everyone that you believe Arrays start at 1."
      ],
      "type": "Talk",
-     "url": "https://conf.techmids.org/speakers/BruceLawson"
+     "url": "https://conf.techmids.org/speakers/JimSeconde"
     }
    ]
   },
@@ -534,20 +536,18 @@
      "url": "https://conf.techmids.org/speakers/ColindaLatour"
     },
     {
-     "id": "JimSeconde",
+     "id": "BruceLawson",
      "room": "Screen 3",
-     "title": "Slop-Driven Development",
+     "title": "The Goose and the Common, or Bollocks to Big Tech",
      "speakers": [
-      "JimSeconde"
+      "BruceLawson"
      ],
      "by": "",
      "abstract": [
-      "The year is 2026. We were promised hoverboots. That did not become the world we live in.",
-      "The world we live in is teaching every developer that they must be an influencer of some sort, for some reason, and AI has arrived to help us do it.",
-      "Join me on a quite frankly ridiculous journey, as I delve into the world of attempting to look at the top of your game, while actually showing everyone that you believe Arrays start at 1."
+      "Bollocks to Big Tech."
      ],
      "type": "Talk",
-     "url": "https://conf.techmids.org/speakers/JimSeconde"
+     "url": "https://conf.techmids.org/speakers/BruceLawson"
     }
    ]
   },
@@ -681,6 +681,6 @@
    ]
   }
  ],
- "version": "17c99469bea5",
- "generated": "2026-11-26T19:00:10.391Z"
+ "version": "a73c2ef8fa09",
+ "generated": "2026-11-27T02:10:41.049Z"
 }
