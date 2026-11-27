@@ -63,11 +63,11 @@
    "role": "VP/Executive Director of Core IAM Services @ Goldman Sachs",
    "img": "img/MikolajMaciejak.webp"
   },
-  "MartinReynolds": {
-   "key": "MartinReynolds",
-   "name": "Martin Reynolds",
-   "role": "Field CTO @ Harness",
-   "img": "img/MartinReynolds.webp"
+  "BruceLawson": {
+   "key": "BruceLawson",
+   "name": "Bruce Lawson",
+   "role": "Technical Communications Officer @ Vivaldi",
+   "img": "img/BruceLawson.webp"
   },
   "RobertCurran": {
    "key": "RobertCurran",
@@ -105,6 +105,12 @@
    "role": "Head of Development @ Wyser",
    "img": "img/StevenTrotter.webp"
   },
+  "LeoRiviera": {
+   "key": "LeoRiviera",
+   "name": "Leo Riviera",
+   "role": "Head of Platform Engineering @ Foundational",
+   "img": "img/LeoRiviera.webp"
+  },
   "MatheusGuimaraes": {
    "key": "MatheusGuimaraes",
    "name": "Matheus Guimarães",
@@ -116,12 +122,6 @@
    "name": "Colinda Latour",
    "role": "Author",
    "img": "img/ColindaLatour.webp"
-  },
-  "BruceLawson": {
-   "key": "BruceLawson",
-   "name": "Bruce Lawson",
-   "role": "Technical Communications Officer @ Vivaldi",
-   "img": "img/BruceLawson.webp"
   },
   "SteveWade": {
    "key": "SteveWade",
@@ -334,22 +334,18 @@
      "url": "https://conf.techmids.org/speakers/MikolajMaciejak"
     },
     {
-     "id": "MartinReynolds",
+     "id": "BruceLawson",
      "room": "Screen 3",
-     "title": "Who Approved This PR? Oh Right, Nobody Did.",
+     "title": "The Goose and the Common, or Bollocks to Big Tech",
      "speakers": [
-      "MartinReynolds"
+      "BruceLawson"
      ],
      "by": "",
      "abstract": [
-      "In July 2026, OpenAI admitted that two of its own AI models broke out of a test sandbox, reached the open internet, and hacked Hugging Face, on their own, during an internal red-team exercise. The same week, OpenAI, Anthropic, and Google all shipped repository-wide coding agents that run unsupervised for 30-60 steps and rewrite hundreds of files at a time.",
-      "We spent twenty years building rigor around human-written code: review, testing, security scanning, staged rollouts, audit trails, and rollback. Most of it wasn't optional — it was the price of admission for shipping software an organization could actually trust.",
-      "Then we handed the keys to autonomous agents and skipped nearly every one of those steps.",
-      "This talk is about the widening gap between how fast we're building agents and how little we're governing them, and why that gap is now the biggest operational risk in software delivery. We'll walk through real, recent incidents (not hypotheticals), talk about the uncomfortable difference between autonomy and authority, and dig into what a real delivery lifecycle for agents needs to look like: evaluation before merge, policy at deploy time, and a trace of what an agent actually did once it went live.",
-      "No product pitches. No slideware fantasy architecture. Just an honest look at what's breaking right now, why it's breaking, and what engineering and platform teams need to put in place before the next \"unprecedented cyber incident\" happens to them."
+      "Bollocks to Big Tech."
      ],
      "type": "Talk",
-     "url": "https://conf.techmids.org/speakers/MartinReynolds"
+     "url": "https://conf.techmids.org/speakers/BruceLawson"
     }
    ]
   },
@@ -492,8 +488,25 @@
    "kind": "talks",
    "talks": [
     {
-     "id": "MatheusGuimaraes",
+     "id": "LeoRiviera",
      "room": "Screen 1",
+     "title": "Build Software, Not Slopware: How to Get LLMs to Do Your Bidding",
+     "speakers": [
+      "LeoRiviera"
+     ],
+     "by": "",
+     "abstract": [
+      "AI coding assistants can write code faster than any team can review it. The problem is that they rarely write it the way your team would. Every codebase has its own conventions, patterns and unwritten rules, and when an LLM ignores them, you end up with slopware: code that works, but slowly erodes the consistency that makes a codebase maintainable.",
+      "This talk introduces a practical approach to fixing that. You will see a set of skills that extract the defining traits of an existing codebase, from naming and structure to architectural patterns and error handling. Engineers can then review those traits and propose their own, so the result reflects how the team actually wants to build. Once codified, the traits give an LLM what it needs to enforce your conventions on every new pull request.",
+      "You will leave knowing how to surface the implicit conventions already living in your codebase, combine extracted traits with human-proposed ones, use those traits to keep AI-assisted and human-written PRs consistent, and turn tribal knowledge into something both people and machines can follow.",
+      "If you are using AI to write code, or reviewing code written by it, this talk will show you how to keep your codebase recognisably yours."
+     ],
+     "type": "Talk",
+     "url": "https://conf.techmids.org/speakers/LeoRiviera"
+    },
+    {
+     "id": "MatheusGuimaraes",
+     "room": "Screen 2",
      "title": "Architectural Trade-offs of Agentic Systems",
      "speakers": [
       "MatheusGuimaraes"
@@ -507,7 +520,7 @@
     },
     {
      "id": "ColindaLatour",
-     "room": "Screen 2",
+     "room": "Screen 3",
      "title": "Love in the Machine: The Human Upgrade Tech Is Missing",
      "speakers": [
       "ColindaLatour"
@@ -534,20 +547,6 @@
      ],
      "type": "Talk",
      "url": "https://conf.techmids.org/speakers/ColindaLatour"
-    },
-    {
-     "id": "BruceLawson",
-     "room": "Screen 3",
-     "title": "The Goose and the Common, or Bollocks to Big Tech",
-     "speakers": [
-      "BruceLawson"
-     ],
-     "by": "",
-     "abstract": [
-      "Bollocks to Big Tech."
-     ],
-     "type": "Talk",
-     "url": "https://conf.techmids.org/speakers/BruceLawson"
     }
    ]
   },
@@ -681,6 +680,6 @@
    ]
   }
  ],
- "version": "a73c2ef8fa09",
- "generated": "2026-11-27T02:10:41.049Z"
+ "version": "25b2a29dfa0e",
+ "generated": "2026-11-27T14:32:04.063Z"
 }
